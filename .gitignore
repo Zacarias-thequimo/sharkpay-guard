@@ -1,0 +1,22 @@
+node_modules/
+.next/
+.env
+.env.local
+*.log
+tsconfig.tsbuildinfo
+data/
+*.db
+*.db-wal
+*.db-shm
+# Rust / Soroban
+target/
+contracts/target/
+*.wasm
+!contracts/policy/policy.wasm
+test_snapshots/
+
+# Video production work (heavy media, not part of the public repo)
+docs/video-work/
+*.mp4
+*.mp3
+*.wav
